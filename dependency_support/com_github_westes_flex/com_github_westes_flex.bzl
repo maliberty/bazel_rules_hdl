@@ -21,6 +21,6 @@ def com_github_westes_flex():
     maybe(
         http_archive,
         name = "rules_flex",
-        sha256 = "04f709d84237b63b6f7dce17be69e460589e546fdc6caca924ed7e53de42a3a8",
-        urls = ["https://github.com/jmillikin/rules_flex/releases/download/v0.3.1/rules_flex-v0.3.1.tar.xz"],
+        sha256 = "52f34e7bf0ed027cfbba8d628938f1524399dba2172e8d910e73ef9a244c1930",
+        urls = ["https://github.com/jmillikin/rules_flex/releases/download/v0.4/rules_flex-v0.4.tar.xz"],
     )
